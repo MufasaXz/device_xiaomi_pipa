@@ -22,4 +22,12 @@
 <resources>
     <!-- Doze: check proximity sensor before pulsing? -->
     <bool name="doze_proximity_check_before_pulse">false</bool>
+
+    <!-- Wi-Fi tablet defaults. Leave the user's saved tile order untouched. -->
+    <string name="quick_settings_tiles_default" translatable="false">
+        internet,bt,flashlight,location,airplane,controls,rotation,dnd,cast,night,dark,screenshot,screenrecord,alarm,battery
+    </string>
+    <string name="quick_settings_tiles_default_split" translatable="false">
+        wifi,bt,flashlight,location,airplane,controls,rotation,dnd,cast,night,dark,screenshot,screenrecord,alarm,battery
+    </string>
 </resources>
